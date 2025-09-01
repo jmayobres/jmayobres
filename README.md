@@ -47,14 +47,6 @@ I'm a **Flutter Developer & Mobile App Architect** based in Miami, passionate ab
   
 </div>
 
-## 🔥 Featured Projects
-
-### 📱 Flutter Packages & Widgets
-- **[reactive_forms_widgets](https://github.com/jmayobres/reactive_forms_widgets)** - Custom reactive form widgets for Flutter
-- **[local_session_timeout](https://github.com/jmayobres/local_session_timeout)** - Session timeout management for Flutter apps
-- **[x_widgets](https://github.com/jmayobres/x_widgets)** - Collection of reusable Flutter widgets
-- **[configurator](https://github.com/jmayobres/configurator)** - Configuration management tool for Flutter
-
 ### 🛠️ Tools & Utilities
 - **[templates](https://github.com/jmayobres/templates)** - Development templates and scaffolding tools
 
@@ -87,14 +79,6 @@ class JuanMayobre extends Developer {
   ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jmayobres&theme=react-dark&hide_border=true)
   
 </div>
-
-## 🎯 Goals for 2024
-
-- [ ] Launch 3 new Flutter packages on pub.dev
-- [ ] Contribute to major Flutter open-source projects
-- [ ] Speak at a Flutter conference or meetup
-- [ ] Mentor junior developers in mobile development
-- [ ] Write technical blog posts about Flutter best practices
 
 ## 🤝 Let's Connect!
 
