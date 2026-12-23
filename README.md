@@ -1,99 +1,30 @@
-# Hi there, I'm Juan Manuel Mayobre 👋
+<a href="https://juanmayobre.com"><img src="./assets/terminal.svg" width="100%" alt="Terminal window. whoami: Juan Mayobre, mobile engineer in Miami. Flutter, mostly. Three side projects in progress, two in Dart and one in Swift, with their names redacted."></a>
 
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=jmayobres&color=blue)
-  [![Website](https://img.shields.io/badge/Website-juanmayobre.com-blue)](https://juanmayobre.com/)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/jmayobres)
-  
-</div>
+I lead Flutter development at AHEAD, on customer apps used by millions of people. I like the whole trip, from architecture and design systems to CI/CD and the nervous minute after you press "Submit for review."
 
-## 🚀 About Me
+### `$ cat now.md`
 
-I'm a **Flutter Developer & Mobile App Architect** based in Miami, passionate about creating beautiful, performant mobile applications. With expertise in cross-platform development, I love turning complex ideas into simple, elegant user experiences.
+- **By day:** customer apps for a major U.S. energy utility and a national home-services brand, plus the Flutter SDK and design system that give each new client app a head start.
+- **By night:** my own apps in Flutter and Swift. They live in private repos until they're ready for company.
+- **In between:** working out which parts of the job AI coding tools are good at, and which parts they only sound good at.
 
-- 🔭 Currently working on Flutter applications and custom widgets
-- 🌱 Exploring advanced Flutter patterns and state management
-- 💡 Contributing to open-source Flutter packages
-- 📱 Specializing in mobile-first development
-- 🎯 Always learning and experimenting with new technologies
+### `$ ls shipped/`
 
-## 🛠️ Tech Stack
+- **Modular banking platform:** customer onboarding and account management in Flutter.
+- **Pharmacy delivery logistics:** route planning on Google Maps, barcode scanning on Cloud ML.
 
-### Mobile Development
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-### Web & Backend
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-## 📊 GitHub Stats
-
-<div align="center">
-  
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jmayobres&show_icons=true&theme=radical&hide_border=true)
-  
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jmayobres&layout=compact&theme=radical&hide_border=true)
-  
-</div>
-
-### 🛠️ Tools & Utilities
-- **[templates](https://github.com/jmayobres/templates)** - Development templates and scaffolding tools
-
-## 🌟 What I'm Up To
+### `$ cat stack.dart`
 
 ```dart
-class JuanMayobre extends Developer {
-  final List<String> currentFocus = [
-    'Flutter Advanced Patterns',
-    'Mobile Architecture',
-    'Open Source Contributions',
-    'Developer Tools'
-  ];
-  
-  String getCurrentMission() => 
-    'Building amazing mobile experiences with Flutter 🚀';
-    
-  Map<String, String> getContactInfo() => {
-    'website': 'https://juanmayobre.com/',
-    'email': 'jmayobres@gmail.com',
-    'location': 'Miami, FL'
-  };
-}
+const stack = {
+  'mobile':   ['Flutter', 'Dart', 'Swift', 'iOS', 'Android'],
+  'web':      ['TypeScript', 'JavaScript', 'GraphQL'],
+  'platform': ['Firebase', 'Fastlane', 'GitHub Actions', 'CircleCI'],
+};
 ```
 
-## 📈 Contribution Graph
+### `$ open juanmayobre.com`
 
-<div align="center">
-  
-  ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jmayobres&theme=react-dark&hide_border=true)
-  
-</div>
+[juanmayobre.com](https://juanmayobre.com) · [LinkedIn](https://www.linkedin.com/in/jmayobre)
 
-## 🤝 Let's Connect!
-
-I'm always interested in collaborating on exciting projects and connecting with fellow developers. Feel free to reach out!
-
-- 🌐 [Website](https://juanmayobre.com/)
-- 📧 [Email](mailto:jmayobres@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com/in/jmayobres)
-
----
-
-<div align="center">
-  
-  💼 **Open for opportunities** | 🤝 **Available for collaboration** | 📚 **Always learning**
-  
-  *"Code is poetry written in logic"* ✨
-  
-</div>
+<sub>My site still accepts a certain cheat code from 1986. ↑ ↑ ↓ ↓ ← → ← → B A</sub>
